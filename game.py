@@ -1,5 +1,8 @@
 import random
 
+name = input("Enter your name: ")
+print("Hello ",name)
+
 def get_choices():
     choices = ["rock","paper","scissors"]
     player_choice = input("Enter your choice(rock, paper, scissors).\n").lower()
@@ -8,11 +11,11 @@ def get_choices():
         print("\nInvalid Input, try Again\n")
         player_choice = input("Enter your choice(rock, paper, scissors)\n\n").lower()
     
-    print ("\nPlayer's choice : ",player_choice)
+    print (name,"'s choice : ",player_choice)
 
     computer_choice = random.choice(choices)
 
-    print("Computer's choice : ",computer_choice)
+    print("\nComputer's choice : ",computer_choice)
 
     return player_choice,computer_choice
 
